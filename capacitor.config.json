@@ -1,0 +1,9 @@
+{
+  "appId": "tr.okul.davranistakip",
+  "appName": "Davranış Takip",
+  "webDir": "public",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
