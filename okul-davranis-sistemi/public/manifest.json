@@ -1,0 +1,18 @@
+{
+  "name": "Davranış Takip - Okul Ödül ve Disiplin Sistemi",
+  "short_name": "DavranışTakip",
+  "description": "Türkiye'deki liseler için ödül/ceza puan, e-Okul Excel/PDF öğrenci içe aktarma ve VDS senkronizasyon sistemi.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%23059669'/%3E%3Cpath d='M96 36l44 20v36c0 30-19 56-44 66-25-10-44-36-44-66V56l44-20z' fill='%23ffffff' opacity='0.95'/%3E%3Cpath d='M78 96l13 13 25-27' stroke='%23059669' stroke-width='12' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
