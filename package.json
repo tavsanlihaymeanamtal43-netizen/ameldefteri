@@ -1,0 +1,17 @@
+{
+  "name": "okul-davranis-sistemi",
+  "version": "1.0.0",
+  "description": "Türkiye'deki liseler için ödül/ceza puan, e-Okul Excel/PDF öğrenci içe aktarma ve VDS senkronizasyon sistemi (HTML/PWA + Android APK).",
+  "scripts": {
+    "cap:add:android": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "cap:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
